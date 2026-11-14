@@ -13,6 +13,8 @@ All notable changes to MT3-Infer will be documented in this file.
   preserving the existing automatic CUDA-or-CPU fallback.
 
 ### Removed
+- Unused `mir-eval` core dependency. Evaluation metrics are outside the
+  inference-only install; model outputs and public APIs are unchanged.
 - Apple MPS device support: `device="mps"` now raises `ValueError`
   unconditionally (previously resolved to `"mps"` when available, or raised
   `RuntimeError` only when unavailable). MLX/MPS backends are permanently

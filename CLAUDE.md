@@ -23,6 +23,8 @@ training path, no batch/streaming/ONNX API exist in this repo; if that
 framing shows up anywhere (docs, comments, planning notes), it's aspirational
 dev-phase bookkeeping, not a README-facing promise — keep it out of
 README.md per the org constitution's no-roadmap-language rule.
+`mir-eval` was removed from core dependencies: no shipped source or test
+imports it, and transcription evaluation is outside this inference package.
 
 ```
 mt3_infer/

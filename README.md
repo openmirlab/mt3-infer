@@ -117,6 +117,9 @@ override) handled consistently across backends.
 **Out of scope:**
 - **Training or fine-tuning** any of the wrapped models — this is an
   inference-only toolkit.
+- **Transcription evaluation metrics.** `mir-eval` is not used by any runtime
+  backend and is not installed with the inference package. Install an
+  evaluation tool separately when measuring transcription quality.
 - **Magenta MT3 (JAX/Flax)** — excluded due to dependency conflicts between
   the JAX/Flax/t5x/seqio stack and the PyTorch ecosystem the other three
   backends share. The three currently-wrapped PyTorch models provide

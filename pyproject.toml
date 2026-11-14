@@ -38,7 +38,6 @@ dependencies = [
     "einops>=0.7.0",
     "scipy>=1.11.4",
     "tqdm>=4.67.1",
-    "mir-eval>=0.8.2",
     "soxr>=1.0.0",
     "absl-py>=2.0.0",
     "tomli>=2.0.0 ; python_version < '3.11'",
